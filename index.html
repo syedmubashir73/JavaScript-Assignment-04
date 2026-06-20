@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 04</title>
+</head>
+
+<body>
+    <center>
+        <strong><ins><h1>Assignment Exercise</h1></strong></ins>
+
+        <br><br><br><br><br>
+
+        <h2>EXERCISE NO.01</h2>
+        <h3>Marks <u id="marks">50</u></h3>
+        <button id="plusBonus">Add Bonus Marks</button>
+        <button id="minusBonus">Deduct Marks</button>
+
+        <br><br><br><br>
+
+        <h2>EXERCISE NO.02</h2>
+        <h3>My Age <u id="age">18</u></h3>
+        <button id="HBD">Birthday</button>
+        <button id="notHBD">Go back one year</button>
+
+        <br><br><br><br>
+
+        <h2>EXERCISE NO.03</h2>
+        <h3>Bulb is now <u id="situation">OFF</u></h3>
+        <button id="on">Turn ON</button>
+        <button id="off">Turn OFF</button>
+    </center>
+
+    <br><br><br><br>
+
+    <footer style="text-align: right;">
+        <h5>Developed by SYED MUBASHIR ALI</h5>
+    </footer>
+</body>
+
+<script>
+    // ==================== FOR EXERCISE NO.01 ====================
+    let abc = document.querySelector("#marks")
+    let plus = document.querySelector("#plusBonus")
+    let minus = document.querySelector("#minusBonus")
+
+    let final = abc.innerHTML
+
+    let bonus = () => {
+        final = Number(abc.innerHTML) + 5
+        abc.innerHTML = final
+    }
+
+    let Deduct = () => {
+        final = abc.innerHTML - 5
+        abc.innerHTML = final
+    }
+
+    plus.addEventListener("click", bonus)
+    minus.addEventListener("click", Deduct)
+
+    // ==================== FOR EXERCISE NO.02 ====================
+    let AGE = document.querySelector("#age")
+    let Birthday = document.querySelector("#HBD")
+    let fool = document.querySelector("#notHBD")
+
+    let currentAge = AGE.innerHTML
+
+    let incrementAge = () => {
+        currentAge++
+        AGE.innerHTML = currentAge
+    }
+
+    let decrementAge = () => {
+        if (currentAge > 0) {
+            currentAge--
+            AGE.innerHTML = currentAge
+        }
+        else {
+            alert("Age can not be less than 0")
+        }
+    }
+
+    Birthday.addEventListener("click", incrementAge)
+    fool.addEventListener("click", decrementAge)
+
+    // ==================== FOR EXERCISE NO.03 ====================
+    let type = document.querySelector("#situation")
+    let ON = document.querySelector("#on")
+    let OFF = document.querySelector("#off")
+
+    let condition = type.innerHTML
+
+    let buttonON = () => {
+        type.innerHTML = "ON"
+    }
+
+    let buttonOFF = () => {
+        type.innerHTML = "OFF"
+    }
+
+    ON.addEventListener("click", buttonON)
+    OFF.addEventListener("click", buttonOFF)
+
+</script>
+
+</html>
